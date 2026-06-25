@@ -1,0 +1,6 @@
+E-COMMERCE INVOICE
+==============================
+Customer : iouigfgdfszdxgfchg
+Amount   : 23569456.0
+Tax      : 3535418.4000000004
+Total    : 27104874.4
